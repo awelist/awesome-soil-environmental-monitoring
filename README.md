@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of resources for soil health assessment, environmental sensor networks, pedometrics, microclimate logging, and ecological monitoring systems.
 
 Continuous monitoring of soil conditions and surrounding environmental parameters enables data-driven land stewardship, carbon sequestration verification, and early detection of ecological degradation. This list is intended for environmental scientists, pedometricians, agronomists, IoT engineers, and ecological researchers.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -61,10 +61,10 @@ Computational models for forecasting soil organic carbon (SOC) dynamics, greenho
 
 ## Related Awesome Lists
 
-- [Awesome Precision Agriculture](https://github.com/brandonhimpfen/awesome-precision-agriculture) — Tools for variable rate technologies, autosteer, and spatial field management.
-- [Awesome Smart Irrigation](https://github.com/brandonhimpfen/awesome-smart-irrigation) — Evapotranspiration modeling, smart controllers, and automated watering hardware.
-- [Awesome Sustainability](https://github.com/brandonhimpfen/awesome-sustainability) — Open projects, frameworks, and datasets targeting environmental sustainability.
-- [Awesome Crop Monitoring & Detection](https://github.com/brandonhimpfen/awesome-crop-monitoring-detection) — Computer vision and multispectral image analysis for crop health and disease detection.
+- [Awesome Precision Agriculture](https://github.com/awelist/awesome-precision-agriculture) — Tools for variable rate technologies, autosteer, and spatial field management.
+- [Awesome Smart Irrigation](https://github.com/awelist/awesome-smart-irrigation) — Evapotranspiration modeling, smart controllers, and automated watering hardware.
+- [Awesome Sustainability](https://github.com/awelist/awesome-sustainability) — Open projects, frameworks, and datasets targeting environmental sustainability.
+- [Awesome Crop Monitoring & Detection](https://github.com/awelist/awesome-crop-monitoring-detection) — Computer vision and multispectral image analysis for crop health and disease detection.
 
 ## Contribute
 
